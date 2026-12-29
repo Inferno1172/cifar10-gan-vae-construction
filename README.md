@@ -33,7 +33,6 @@ These four runs use the same 5,000-image evaluation protocol across three genera
 - [partA_best_weights.h5](partA_best_weights.h5) — supplied generator weights.
 - [partA_1000_images.zip](partA_1000_images.zip) — 1,000 generated PNG images.
 - [figures/](figures/) — training curves, checkpoint comparisons and evaluation plots.
-- [partA_EDA.ipynb](partA_EDA.ipynb) and [partA_Preprocessing.ipynb](partA_Preprocessing.ipynb) — earlier exploratory notebooks.
 
 ## Getting started
 
